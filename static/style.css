@@ -1,0 +1,210 @@
+body {
+    background-color: rgb(237, 234, 221);
+}
+
+h1 {
+    font-size: 40px;
+    color: rgb(40, 19, 14);
+    text-shadow: 0 2px 4px rgb(197, 135, 121);
+    transition: 0.3s ease;
+}
+
+/* choose a banner */
+.banner-label {
+    color: rgb(40, 19, 14);
+}
+
+h1:hover {
+    transform: scale(1.02);
+}
+
+#text {
+    background-color: rgb(253, 252, 251);
+    color: #28130E;
+    border: 2px solid rgb(40, 19, 14);
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 16px;
+}
+
+#text::placeholder {
+    color: #973B55;
+}
+
+button {
+    background-color: rgb(40, 19, 14);
+    color: rgb(244, 232, 232);
+    font-size: 16px;
+    padding: 11px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(18, 45, 221, 0.2);
+}
+
+button:hover {
+    background-color: rgb(90, 4, 53);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(252, 50, 201, 0.393);
+}
+
+button:active {
+    transform: translateY(0) scale(0.97);
+}
+
+pre {
+    font-family: monospace;
+    overflow-x: auto;
+}
+
+.ascii-box {
+    border: 2px solid rgb(40, 19, 14);
+    border-radius: 10px;
+    padding: 16px;
+    background-color: rgb(253, 252, 251);
+    display: block;
+    width: 100%;
+    max-width: 1900px;
+    min-height: 120px;
+    overflow-x: auto;
+    overflow-y: auto;
+    box-sizing: border-box;
+    font-family: monospace;
+    line-height: 1.2;
+    white-space: pre;
+    scrollbar-width: auto;
+    scrollbar-color: #888 #e0e0e0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.ascii-box:hover {
+    border-color: rgb(90, 4, 53);
+    box-shadow: 0 6px 18px rgb(135, 54, 100);
+}
+
+.ascii-box::-webkit-scrollbar {
+    height: 12px;
+    width: 12px;
+}
+
+.ascii-box::-webkit-scrollbar-track {
+    background: rgb(249, 230, 230);
+    border-radius: 6px;
+}
+
+.ascii-box::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 6px;
+}
+
+.ascii-box::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+button:focus-visible {
+    outline: 3px solid rgb(40, 19, 14);
+    outline-offset: 3px;
+}
+
+textarea {
+    width: 100%;
+    max-width: 800px;
+    padding: 12px;
+    border: 2px solid  rgb(40, 19, 14);
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: rgb(40, 19, 14);
+    box-shadow: 0 0 5px rgb(40, 19, 14);
+}
+
+select {
+    padding: 9px 14px;
+    border: 2px solid rgb(249, 230, 230);
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+label {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+h2 {
+    color:  rgb(40, 19, 14);
+    margin-top: 25px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        margin: 20px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    textarea {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .ascii-box {
+        width: 100%;
+        font-size: 13px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    body {
+        margin: 12px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    button {
+        width: 100%;
+        padding: 13px;
+        font-size: 15px;
+    }
+
+    textarea {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    select {
+        max-width: 100%;
+        font-size: 14px;
+    }
+
+    label {
+        font-size: 14px;
+    }
+
+    .ascii-box {
+        width: 100%;
+        min-height: 100px;
+        font-size: 11px;
+        padding: 10px;
+    }
+}
